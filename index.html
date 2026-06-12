@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia dos Namorados ❤️</title><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff4d6d,#ff8fa3,#ffc2d1);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+animation:fadeIn 3s ease;
+}
+
+.hero h1{
+font-size:4rem;
+text-shadow:0 0 20px white;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-top:10px;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+.gallery{
+padding:50px 20px;
+}
+
+.gallery img{
+width:300px;
+max-width:90%;
+border-radius:20px;
+margin:15px;
+box-shadow:0 0 20px rgba(255,255,255,.5);
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.message{
+max-width:900px;
+margin:auto;
+padding:40px;
+font-size:1.1rem;
+line-height:1.8;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+border-radius:20px;
+}
+
+.player{
+margin:40px;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+margin:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+footer{
+padding:30px;
+font-size:18px;
+}
+</style></head><body><div class="hearts"></div><section class="hero">
+<h1>❤️ EU TE AMO ❤️</h1>
+<p>Feliz Dia dos Namorados Meu Amor 💖</p>
+</section><section class="gallery">
+<h2>Nós Dois 💕</h2><img src="foto1.jpg">
+<img src="foto2.jpg">
+</section><section class="player"><h2>🎵 Nossa Música 🎵</h2><audio id="music">
+<source src="dieforyou.mp3" type="audio/mpeg">
+</audio><button onclick="music.play()">▶️ Play</button>
+<button onclick="music.pause()">⏸️ Pause</button>
+<button onclick="music.currentTime -= 10">⏪ -10s</button>
+<button onclick="music.currentTime += 10">⏩ +10s</button>
+
+</section><section class="message"><h2>💌 Para o Amor da Minha Vida 💌</h2><p>
+Amor hoje eu queria lhe dizer umas coisas, obrigado por estar ao meu lado nos momentos aonde eu me sentir muito ruim e muito mal, mas você estava lá, ao meu lado me confortando e me acalmando🥺.
+<br><br>Vamos completar 10 meses juntos daqui uns dias e eu estou ansioso para que a gente se divirta e seja feliz ao lado um do outro🤩🥳🥰.
+<br><br>
+
+Obrigado meu amor por tudo que você já fez por mim,pelo carinho,amor,brincadeiras,sorrisos e tudo amor.
+<br><br>
+
+Eu quero te dizer que eu te amo muito muito muito mesmo amor💖.
+<br><br>
+
+Eu quero continuar seu namorado até o dia que nós iremos nos casar e vivermos juntos tudo aquilo que queríamos 💗.
+<br><br>
+
+Obrigado meu amor por estar ao meu lado e por ser minha namorada🥰.
+<br><br>
+
+Se eu fosse um gato e tivesse 7 vidas e nessas 7 vidas tivesse você, eu escolheria sempre você nas 7 vidas 🥹💘💝.
+<br><br>
+
+Eu estou tentando melhorar como namorado e ser aquele que você mais queria, eu estou me esforçando minha vida😁.
+<br><br>
+
+Me perdoe por tudo que eu lhe fiz mal,nossas discussões,nossas brigas,nossos desentendimentos...
+<br><br>
+
+No final de tudo eu só quero que a gente se resolva e melhore para evitar esses tipos de conflitos que ocorre em nosso relacionamento🙂.
+<br><br>
+
+Eu estou disposto a melhorar e ser um bom namorado a partir de hoje em diante😁💝.
+<br><br>
+
+💖 Feliz Dia dos Namorados Meu Amor 💖
+💞💕💞💕💞💝💘
+
+</p></section><footer>
+❤️ Para sempre nós ❤️
+</footer><script>
+const hearts = document.querySelector('.hearts');
+
+setInterval(()=>{
+const heart=document.createElement('div');
+heart.classList.add('heart');
+heart.innerHTML='💖';
+
+heart.style.left=Math.random()*100+'vw';
+heart.style.fontSize=(Math.random()*20+15)+'px';
+
+hearts.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+},300);
+</script></body>
+</html>
